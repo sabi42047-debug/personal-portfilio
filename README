@@ -1,1 +1,21 @@
+# Personal Portfolio
 
+A personal portfolio website built with React, TypeScript, and Vite.
+
+## Tech Stack
+
+- React
+- TypeScript
+- Vite
+
+## Getting Started
+
+### Prerequisites
+
+- Node.js
+- npm
+
+### Installation
+
+```bash
+npm install
